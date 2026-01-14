@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ResumeRank</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>ResumeRank</h1>
+        <p>Score resumes against a job description.</p>
+      </header>
+      <section class="panel">
+        <textarea id="jobInput" rows="6" placeholder="Paste the job description..."></textarea>
+        <div class="actions">
+          <button id="rankButton">Rank resumes</button>
+          <button id="seedButton" class="ghost">Load sample resumes</button>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Top matches</h2>
+        <ul id="results"></ul>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
